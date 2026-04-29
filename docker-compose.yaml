@@ -17,7 +17,7 @@ services:
       - steel-net
 
   backend:
-    image: ghcr.io/OlgaStarikova/steel-backend:latest
+    image: ghcr.io/olgastarikova/steel-backend:latest
     restart: always
     depends_on:
       - db
@@ -32,7 +32,7 @@ services:
       - steel-net
 
   frontend:
-    image: ghcr.io/OlgaStarikova/steel-frontend:latest
+    image: ghcr.io/olgastarikova/steel-frontend:latest
     restart: always
     depends_on:
       - backend
